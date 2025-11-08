@@ -1,0 +1,14 @@
+package GuilhermeGomes;
+
+public class ggn17 {
+    public static void main(String[] args) {
+    	System.out.println("***************************************************************************************************************");
+    	System.out.println("*Aluno Guilherme Gomes Nunes - 0024137");
+    	System.out.println("*Classe ggn17 - 17: Quadrado dos números de 1 a 10.");
+    	System.out.println("***************************************************************************************************************");
+        for (int i = 1; i <= 10; i++) {
+            int quadrado = i * i;
+            System.out.println(i + "² = " + quadrado);
+        }
+    }
+}
